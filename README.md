@@ -3,8 +3,9 @@
 ## Estructura de datos
 ## Estudiante:Nicole Dominguez
 
-## Practica 1.1 Metodo Burbuja
-### Fecha 20/04/2026
+## Practica 1.2 Metodo Burbuja Avanzado
+### Fecha 21/04/2026
 ### Descripcion:
 
-Cree la clase `MetodoBurbuja` que implementa metodo de ordenamiento ascendente y descente y un  metodo para im primir.Con constructor que in stancia una variable global.
+Cree la clase `MetodoBurbujaAvanzada` que implementa metodo de ordenamiento ascendente y descente usando burbuja, incluye un metodo para imprim irlo, un  constructor que iniocializa la variable global y cuenta las comparaciones realizadas.
+
